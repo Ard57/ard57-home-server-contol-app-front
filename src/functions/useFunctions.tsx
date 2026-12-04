@@ -5,12 +5,6 @@ export interface MockUser {
   name: string;
 }
 
-export interface StatusResponse {
-  status: 'active' | 'inactive';
-  usersConnected: number;
-  users: MockUser[];
-}
-
 const functions = getFunctions(app, "europe-central2");
 
 const functionsApi = {
