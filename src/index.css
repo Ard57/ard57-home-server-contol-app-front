@@ -1,4 +1,6 @@
 @import "tailwindcss";
+@source not "../emulator";
+@source not "../functions";
 
 html, body, #root {
   height: 100%;
