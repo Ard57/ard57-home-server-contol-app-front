@@ -1,9 +1,6 @@
 import React, { createContext, useContext } from 'react';
 import { getFunctions, httpsCallable } from "firebase/functions";
 import { app } from "../firebase";
-export interface MockUser {
-  name: string;
-}
 
 const functions = getFunctions(app, "europe-central2");
 
