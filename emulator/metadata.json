@@ -1,0 +1,8 @@
+{
+  "name": "Remix Server Power Emulator",
+  "description": "Tactile home server boot emulator featuring rack power controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
