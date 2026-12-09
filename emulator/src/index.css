@@ -1,0 +1,74 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    opacity: 0.4;
+    filter: drop-shadow(0 0 15px rgba(239, 68, 68, 0.4));
+  }
+  50% {
+    opacity: 0.9;
+    filter: drop-shadow(0 0 35px rgba(239, 68, 68, 0.9));
+  }
+}
+
+@keyframes onlineGlow {
+  0%, 100% {
+    opacity: 0.6;
+    filter: drop-shadow(0 0 20px rgba(34, 197, 94, 0.5));
+  }
+  50% {
+    opacity: 1;
+    filter: drop-shadow(0 0 45px rgba(34, 197, 94, 0.9));
+  }
+}
+
+@keyframes fanSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-fan {
+  animation: fanSpin 0.35s linear infinite;
+}
+
+.animate-fan-fast {
+  animation: fanSpin 0.12s linear infinite;
+}
+
+/* Custom scrollbar for server log terminal */
+.terminal-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.terminal-scroll::-webkit-scrollbar-track {
+  background: rgba(24, 24, 27, 0.6);
+}
+.terminal-scroll::-webkit-scrollbar-thumb {
+  background: rgba(63, 63, 70, 0.8);
+  border-radius: 3px;
+}
+.terminal-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(113, 113, 122, 0.9);
+}
+
+@keyframes xpMarquee {
+  0% {
+    transform: translateX(-50px);
+  }
+  100% {
+    transform: translateX(200px);
+  }
+}
+
+.animate-xp-marquee {
+  animation: xpMarquee 1.5s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}

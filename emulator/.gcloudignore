@@ -1,0 +1,11 @@
+#!include:.dockerignore
+.gcloudignore
+.git
+.gitignore
+node_modules/
+dist/
+server.js
+project.zip
+.env*
+*.log
+
